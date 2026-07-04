@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أحلى زغروطة للنجاح</title>
+    <style>
+        /* شوية ألوان وحركات عشان الزرار يبقى شكله حلو */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #fce4ec; /* لون بينك فاتح ومبهج */
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        button {
+            font-size: 2rem;
+            padding: 20px 40px;
+            background-color: #e91e63; /* لون بينك غامق للزرار */
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 6px 10px rgba(0,0,0,0.2);
+            transition: transform 0.1s;
+        }
+        button:active {
+            /* حركة صغيرة لما تدوسي على الزرار */
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body>
+
+    <button onclick="playZagrouta()">يلا زغروطة! 💃 لووولووولي</button>
+
+    <audio id="zagroutaSound" src="zagrouta.mp3"></audio>
+
+    <script>
+        // الكود اللي بيشغل الصوت لما تدوسي على الزرار
+        function playZagrouta() {
+            var audio = document.getElementById("zagroutaSound");
+            audio.play();
+        }
+    </script>
+
+</body>
+</html>
